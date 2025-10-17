@@ -1,0 +1,87 @@
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  background: linear-gradient(180deg, #0A0F1E, #1B2735, #2C3E50);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.app {
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.title {
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+}
+
+.lang-select {
+  margin-bottom: 20px;
+}
+
+select {
+  background: transparent;
+  border: 1px solid #FFE606;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.upload-section, .result-section {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 12px;
+}
+
+button {
+  background: transparent;
+  border: 2px solid #FFE606;
+  color: #FFE606;
+  padding: 10px 15px;
+  border-radius: 10px;
+  font-weight: 600;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #FFE606;
+  color: #0A0F1E;
+}
+
+#photoInput {
+  display: block;
+  margin: 10px auto;
+}
+
+#uploadedImage {
+  width: 100%;
+  border-radius: 12px;
+  margin-top: 10px;
+}
+
+.recommendation {
+  margin-top: 15px;
+  text-align: left;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  color: #f1f1f1;
+  background: rgba(0,0,0,0.3);
+  padding: 10px;
+  border-radius: 10px;
+  border-left: 4px solid #FFE606;
+}
+
+footer {
+  margin-top: 30px;
+  font-size: 0.8rem;
+  opacity: 0.8;
+}
